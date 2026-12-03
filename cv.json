@@ -1,0 +1,47 @@
+{
+  "name": "Doruk",
+  "title": "Management Information Systems Student",
+  "location": "Istanbul, Türkiye",
+  "summary": "MIS student at Boğaziçi University who enjoys building things for the web. Currently learning full-stack web development with Node.js and Express, and deploying projects to the cloud.",
+  "contact": {
+    "email": "dorukshn11@gmail.com",
+    "github": "https://github.com/dorukshn",
+    "linkedin": ""
+  },
+  "education": [
+    {
+      "school": "Boğaziçi University",
+      "degree": "B.S. in Management Information Systems",
+      "years": "2023 – Present",
+      "details": "Fall 2026 courses: Advanced Web Development (MIS 233), Information Technology Infrastructures (MIS 251), Managerial Statistics, Financial Accounting (AD 213)."
+    }
+  ],
+  "skills": [
+    "HTML & CSS",
+    "JavaScript",
+    "Node.js & Express",
+    "REST APIs",
+    "Git & GitHub",
+    "Cloud deployment (Render)",
+    "Business statistics",
+    "Financial accounting basics"
+  ],
+  "projects": [
+    {
+      "name": "Campus Events Platform",
+      "description": "Group startup project (3 people): a platform for discovering events on the Boğaziçi campus, including a business idea and its website."
+    },
+    {
+      "name": "CV Website with AI Chatbot",
+      "description": "This website. A Node.js/Express app with an AI chatbot that answers questions about my CV, deployed on Render."
+    }
+  ],
+  "languages": [
+    "Turkish (native)",
+    "English (academic, courses taught in English)"
+  ],
+  "interests": [
+    "Scuba diving (training for 2-star diver certification)",
+    "Organizing events"
+  ]
+}
